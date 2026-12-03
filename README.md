@@ -1,24 +1,24 @@
-# This Is Not A Store
+# Unstore 🛍️
 
-***Visit The Demo***
-[The UNStore](https://un-store.vercel.app/)
+A modern e-commerce frontend built with Next.js and TypeScript.
 
+**[🌐 Live Demo](https://un-store.vercel.app/)**
 
+## Features
 
+- **Interactive Hero** — Multi-layer mouse-responsive animations with independent movement speeds.
+- **Authentication** — Login and user interactions powered by Mock API.
+- **Dark & Light Mode** — Theme switching with violet accents in Dark Mode.
+- **Responsive Design** — Optimized for desktop and mobile.
+- **Cloudinary Images** — High-quality images hosted and delivered through Cloudinary.
 
+## Built With
 
-## Getting Started
+- Next.js
+- TypeScript
+- Cloudinary
+- Mock API
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+A frontend project focused on interactive animations and visual experience.
